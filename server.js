@@ -817,6 +817,7 @@ app.use("/uploads", require("./routes/uploads"));
 app.use("/pubAssets", require("./routes/pubAssets"));
 app.use("/proc", require("./routes/proc"));
 app.use("/api", require("./routes/api"));
+app.use("/sfs", require("./routes/sfs"));
 
 app.get("/account/:u", async (req, res) => {
   const url = req.originalUrl;

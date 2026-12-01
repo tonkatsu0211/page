@@ -24,8 +24,7 @@ router.get(["/:id", "/:id.html"], (req, res, next) => {
     page: `sfs/${id}`,
     top: `ストリートファイターS V${id} アップデートノート`,
     error: null,
-    url: null,
-    maxFileSize
+    url: null
   }, "sfs", "sfs");
 });
 

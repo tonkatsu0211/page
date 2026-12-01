@@ -6,14 +6,11 @@ const cookieParser = require("cookie-parser");
 const session = require("express-session");
 
 router.get(["/"], (req, res, next) => {
-  return next();
   render(req, res, "index", {
-    title: "_tonkatsu_のページ",
-    page: "service",
-    top: "Webサービス",
-    serviceIds,
-    serviceNames
-  }, "service", "service");
+    title: "準備中",
+    page: "constructing",
+    top: "準備中"
+  }, "sfs");
 });
 
 router.get(["/1_2", "/1_2.html"], (req, res) => {

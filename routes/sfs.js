@@ -6,7 +6,7 @@ const cookieParser = require("cookie-parser");
 const session = require("express-session");
 
 router.get(["/"], (req, res, next) => {
-  next();
+  return next();
   render(req, res, "index", {
     title: "_tonkatsu_のページ",
     page: "service",
@@ -18,7 +18,7 @@ router.get(["/"], (req, res, next) => {
 
 router.get(["/:id", "/:id.html"], (req, res, next) => {
   let id = req.params.id;
-  if (id != "1.2") next();
+  if (id != "1.2") return next();
   render(req, res, id, {
     title: `ストリートファイターS V${id} アップデートノート`,
     page: `sfs/${id}`,

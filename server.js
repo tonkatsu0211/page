@@ -74,9 +74,8 @@ function base64urlToBase64(str) {
     .padEnd(Math.ceil(str.length / 4) * 4, "=");
 }
 
-const publicKey =
-  "BBmY-u5pSnhmOhOLWG5w_4MN2wPWloZRzIzp2iXuJBYCJQ48_Qmw5-_vl0vEI4PDzjDBa9lPokKBSVg-V0SL8JE";
-const privateKey = "mGbOvFaAMXRMoFIKrJg44gqTJFOPJMLJkKpH5gd-UwM";
+const publicKey = process.env.VAPID_PUBLIC_KEY;
+const privateKey = process.env.VAPID_SECRET_KEY;
 
 webPush.setVapidDetails("mailto:example@example.com", publicKey, privateKey);
 

@@ -16,13 +16,11 @@ router.get(["/"], (req, res, next) => {
   }, "service", "service");
 });
 
-router.get(["/:id", "/:id.html"], (req, res, next) => {
-  let id = req.params.id;
-  if (id != "1_2") return next();
-  render(req, res, id, {
-    title: `ストリートファイターS V${id} アップデートノート`,
-    page: `sfs/${id}`,
-    top: `ストリートファイターS V${id} アップデートノート`,
+router.get(["/1_2", "/1_2.html"], (req, res) => {
+  render(req, res, "1_2", {
+    title: "ストリートファイターS V1.2 アップデートノート",
+    page: "sfs/1_2",
+    top: "ストリートファイターS V1.2 アップデートノート",
     error: null,
     url: null
   }, "sfs", "sfs");

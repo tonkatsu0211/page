@@ -18,7 +18,7 @@ router.get(["/"], (req, res, next) => {
 
 router.get(["/:id", "/:id.html"], (req, res, next) => {
   let id = req.params.id;
-  if (id != "1.2") return next();
+  if (id != "1_2") return next();
   render(req, res, id, {
     title: `ストリートファイターS V${id} アップデートノート`,
     page: `sfs/${id}`,

@@ -5,6 +5,12 @@ const origin = "https://dnw22h-3000.csb.app"
 const assets = "https://y3sjh2.csb.app"
 
 function render(req, res, view, data = {},  tag = "", locate = "") {
+  console.log({
+    view,
+    name: locate ? `${locate}/${view}` : view,
+    tag,
+    locate
+  });
   const qE = req.query.e || "";
   if (view == "error" && qE) {
     console.log(`redirect by 404 to /error?e=${qE}`);
